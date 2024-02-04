@@ -12,7 +12,7 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 
 <h2>Entregables</h2>
 
-* [Backlog del proyecto](Backlog)
+* [Backlog del proyecto](https://github.com/users/catorrese/projects/1)
 * [Listado de tareas, epicas, features y backlog de arquitectura](https://uniandes-rcaicedom.atlassian.net/jira/software/projects/LCBR/boards/1/backlog)
 * [Vision de Arquitectura]()
 * [Hoja de trabajo](https://uniandes-my.sharepoint.com/:b:/g/personal/r_caicedom_uniandes_edu_co/Ea-PwZnkPYtBvLm45P86PxoBheC6u6GZvN7u7eYsC7DTeg?e=dDF8eD)
