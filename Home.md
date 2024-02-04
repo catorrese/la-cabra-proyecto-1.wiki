@@ -10,7 +10,7 @@ Caicedo | Romy | r.caicedom@uniandes.edu.co | rcaicedom
 Torres | Carlos | ca.torrese@uniandes.edu.co | catorrese
 Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 
-<h2>Entregables</h2>
+<h2>Entregables Semana 2</h2>
 
 * [Backlog del proyecto](https://github.com/users/catorrese/projects/1)
 * [Listado de tareas, epicas, features y backlog de arquitectura](https://uniandes-rcaicedom.atlassian.net/jira/software/projects/LCBR/boards/1/backlog)
